@@ -1,5 +1,7 @@
 # Do Sinal Contínuo aos Bits: Laboratório Interativo de Processamento de Sinais no Marimo.
 
+[![Open in molab](https://molab.marimo.io/molab-shield.svg)](https://molab.marimo.io/notebooks/nb_j1r3zJszExtg9d5JtNdQai)
+
 Notebook interativo em Python desenvolvido no **Marimo** para explorar, de forma visual e reativa, a passagem de um sinal contínuo para amostras quantizadas (`array`), palavras binárias (*bits*), análise espectral (FFT), filtragem digital e referência de aquisição em **MicroPython**.
 
 ## 🎯 Problema
